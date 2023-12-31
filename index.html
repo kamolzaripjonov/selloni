@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selloni — Home</title>
+  <meta name="description" content="Selloni — Soddalashgan mahsulot sotish va landing sahifasi" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav" role="navigation">
+        <div class="brand">
+          <div class="logo">S</div>
+          <div>
+            <h1>Selloni</h1>
+            <p>Modern sales &amp; analytics</p>
+          </div>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="#features">Xususiyatlar</a></li>
+            <li><a href="#pricing">Narxlar</a></li>
+            <li><a href="#testimonials">Fikrlar</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+          </ul>
+        </nav>
+
+        <div style="display:flex;gap:12px;align-items:center">
+          <button class="mobile-toggle" id="mobileToggle">Menu</button>
+          <a class="cta" href="#">Bepul Sinov</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <span class="eyebrow">Yangi</span>
+          <h2>Selloni bilan savdoni soddalashtiring — <br> mijozlaringizni oshiring va analitikani aniqlang</h2>
+          <p class="lead">Oson integratsiya, real vaqtda statistikalar va sotuv jarayonini avtomatlashtirish — hammasi bitta platformada.</p>
+          <div class="actions">
+            <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Bepul sinab ko'rish</button>
+            <button class="btn btn-ghost" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">Narxlarni ko'rish</button>
+          </div>
+
+          <div class="features" style="margin-top:20px">
+            <div class="feature">
+              <h3>Oson sozlash</h3>
+              <p>Integratsiya shablonlari va import vositalari bilan tez boshlang.</p>
+            </div>
+            <div class="feature">
+              <h3>Real vaqtda</h3>
+              <p>Dashboard orqali sotuvlarni va xulq-atvorni kuzating.</p>
+            </div>
+            <div class="feature">
+              <h3>Xavfsizlik</h3>
+              <p>Ma'lumotlaringiz shifrlangan va xavfsiz joyda saqlanadi.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="mock">
+          <div class="screen" aria-hidden="true">
+            <div class="pill"></div>
+            <div style="width:100%;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+              <div style="font-weight:700">Selloni</div>
+              <div class="muted">Online</div>
+            </div>
+
+            <div class="cards">
+              <div class="mini">
+                <div style="font-size:12px">Kunlik</div>
+                <h4>+24%</h4>
+              </div>
+              <div class="mini">
+                <div style="font-size:12px">Sotuv</div>
+                <h4>1340</h4>
+              </div>
+              <div class="mini">
+                <div style="font-size:12px">Yangi mijoz</div>
+                <h4>46</h4>
+              </div>
+              <div class="mini">
+                <div style="font-size:12px">Konversiya</div>
+                <h4>5.8%</h4>
+              </div>
+            </div>
+
+            <div style="margin-top:18px;width:100%">
+              <div style="height:8px;background:rgba(255,255,255,0.03);border-radius:10px;overflow:hidden">
+                <div style="width:68%;height:100%;background:linear-gradient(90deg,#7c3aed,#06b6d4);border-radius:10px"></div>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:12px;color:var(--muted)">
+                <div>Do'kon</div>
+                <div>Analitika</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="pricing" class="hero-card">
+        <h3>Nima uchun Selloni?</h3>
+        <p class="muted">Har qanday hajmdagi bizneslar uchun mos, foydalanish qulay va kengaytiriladigan platforma.</p>
+
+        <div class="pricing">
+          <div class="price-card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <h4>Starter</h4>
+                <div class="price">$0<span style="font-size:14px;color:var(--muted);font-weight:600">/oy</span></div>
+              </div>
+              <div class="muted">Eng mashhur</div>
+            </div>
+            <ul style="margin-top:12px;color:var(--muted);padding-left:18px">
+              <li>50 produkt</li>
+              <li>Asosiy analytics</li>
+              <li>Email yordami</li>
+            </ul>
+            <div style="margin-top:12px">
+              <button class="btn btn-primary">Ro'yxatdan o'tish</button>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <h4>Growth</h4>
+            <div class="price">$29<span style="font-size:14px;color:var(--muted);font-weight:600">/oy</span></div>
+            <ul style="margin-top:12px;color:var(--muted);padding-left:18px">
+              <li>Cheksiz produkt</li>
+              <li>Integratsiya + API</li>
+              <li>Priority yordam</li>
+            </ul>
+            <div style="margin-top:12px">
+              <button class="btn btn-primary">Sinab ko'rish</button>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <h4>Enterprise</h4>
+            <div class="price">Custom</div>
+            <p class="muted">Kengaytirilgan xizmatlar va SLA</p>
+            <div style="margin-top:12px">
+              <button class="btn btn-ghost">So'rov yuborish</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="hero-card">
+        <h3>Mijozlarimiz nima deydi</h3>
+        <p class="muted">Selloni yordamida sotuvlarimiz 3 oyda 2 barobar oshdi.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">
+          <div style="padding:12px;background:var(--card);border-radius:10px">
+            <strong>Ali T.</strong>
+            <p class="muted">"Juda sodda va tez integratsiya qildik. Support ajoyib."</p>
+          </div>
+          <div style="padding:12px;background:var(--card);border-radius:10px">
+            <strong>Laylo M.</strong>
+            <p class="muted">"Analitika orqali qaysi mahsulotlar ishlashini aniq ko'rdik."</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="hero-card">
+        <h3>Aloqa</h3>
+        <p class="muted">Savollaringiz bo'lsa, yozing — biz 24 soat ichida javob beramiz.</p>
+        <form id="contactForm" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+          <input name="name" placeholder="Ism" required style="flex:1;min-width:200px;padding:10px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit">
+          <input name="email" placeholder="Email" type="email" required style="flex:1;min-width:200px;padding:10px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit">
+          <textarea name="message" placeholder="Xabaringiz" required style="width:100%;min-height:120px;padding:10px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit"></textarea>
+          <div style="width:100%;display:flex;justify-content:flex-end">
+            <button type="submit" class="btn btn-primary">Yuborish</button>
+          </div>
+        </form>
+      </section>
+
+      <footer>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>
+            <strong>Selloni</strong>
+            <div class="muted">© "Selloni" 2025</div>
+          </div>
+          <div class="muted">Sizni qiziqtirgan savollar? <a href="#contact">Bog'laning</a></div>
+        </div>
+      </footer>
+    </main>
+</div>
+</body>
+<script src="./script/script.js"></script>
+</html>
